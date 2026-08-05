@@ -4,7 +4,7 @@ A clean, modern and fully responsive single-page portfolio website designed to s
 
 ## 🚀 Live Demo
 You can view the live site here: 
-[https://eude06.github.io/portfolio/](//https://eude06.github.io/portfolio/)
+[https://eude06.github.io/portfolio/](https://eude06.github.io/portfolio/)
 
 ## 🛠️ Tech Stack
 * **Frontend:** HTML5, CSS3, JavaScript
